@@ -1,0 +1,291 @@
+1
+00:00:00,000 --> 00:00:02,974
+[MÓDULO 01] Seja muito bem-vindo à nossa instituição.
+
+2
+00:00:02,974 --> 00:00:14,362
+[MÓDULO 01] A partir deste momento, você inicia uma nova etapa dentro de uma organização que exige responsabilidade, comprometimento, disciplina e respeito à hierarquia.
+
+3
+00:00:14,362 --> 00:00:22,922
+[MÓDULO 01] Ingressar na corporação significa assumir responsabilidades. Não basta vestir um uniforme ou portar uma identificação.
+
+4
+00:00:22,922 --> 00:00:31,336
+[MÓDULO 01] É necessário conhecer as regras, respeitar os procedimentos e compreender que cada atitude representa a instituição.
+
+5
+00:00:31,336 --> 00:00:45,843
+[MÓDULO 01] Durante este treinamento, você conhecerá as normas internas, os procedimentos operacionais, os limites de atuação, as ferramentas de comunicação e os critérios necessários para construir sua carreira.
+
+6
+00:00:45,843 --> 00:00:52,589
+[MÓDULO 01] Preste atenção em cada módulo. O desconhecimento das regras não justifica seu descumprimento.
+
+7
+00:00:52,589 --> 00:00:54,620
+[MÓDULO 01] Sua trajetória começa agora.
+
+8
+00:00:56,120 --> 00:01:04,066
+[MÓDULO 02] Módulo de Hierarquia e Disciplina. Toda organização policial se sustenta sobre uma estrutura hierárquica clara.
+
+9
+00:01:04,066 --> 00:01:17,023
+[MÓDULO 02] Como novo integrante, você deve respeitar seus superiores hierárquicos e cumprir determinações legítimas, sem tomar decisões administrativas ou operacionais além da sua competência.
+
+10
+00:01:17,023 --> 00:01:24,969
+[MÓDULO 02] Respeite os instrutores durante todos os treinamentos e mantenha postura profissional dentro e fora de serviço.
+
+11
+00:01:24,969 --> 00:01:30,194
+[MÓDULO 02] Nunca utilize sua patente para intimidar, constranger ou obter vantagens.
+
+12
+00:01:30,194 --> 00:01:39,644
+[MÓDULO 02] Em caso de dúvidas ou problemas, procure a cadeia de comando e apresente discordâncias de forma respeitosa pelos canais apropriados.
+
+13
+00:01:39,644 --> 00:01:45,800
+[MÓDULO 02] Lembre-se: a hierarquia organiza a instituição, mas não autoriza abusos de autoridade.
+
+14
+00:01:47,300 --> 00:01:53,303
+[MÓDULO 03] Módulo de Regras de Patrulhamento. Atenção máxima às duas proibições fundamentais.
+
+15
+00:01:53,303 --> 00:02:07,504
+[MÓDULO 03] Primeiro: é proibido patrulhar sozinho. Nenhum policial pode iniciar patrulhamento individualmente ou retirar viatura para assuntos particulares ou ocorrências por conta própria sem autorização.
+
+16
+00:02:07,504 --> 00:02:14,971
+[MÓDULO 03] Sem contingente suficiente, permaneça na unidade aguardando formação de equipe ou orientação superior.
+
+17
+00:02:14,971 --> 00:02:30,636
+[MÓDULO 03] Segundo: é proibido aluno patrulhar com outro aluno. Alunos não podem formar equipe apenas entre si; é obrigatória a presença de pelo menos um policial de cargo superior para acompanhamento, supervisão e segurança.
+
+18
+00:02:30,636 --> 00:02:42,055
+[MÓDULO 03] Além disso, é proibido retirar viaturas sem autorização, usá-las para fins particulares, abandonar a equipe ou trocar de viatura sem comunicar a supervisão.
+
+19
+00:02:42,055 --> 00:02:46,960
+[MÓDULO 03] Respeite os setores e mantenha comunicação constante com a central.
+
+20
+00:02:48,460 --> 00:02:57,302
+[MÓDULO 04] Módulo de Acesso a Áreas Restritas e Operações. O ingresso em favelas e áreas restritas sem autorização é terminantemente proibido.
+
+21
+00:02:57,302 --> 00:03:06,346
+[MÓDULO 04] Não inicie incursões por iniciativa própria e não utilize viaturas para acessar áreas restritas sem autorização do comando competente.
+
+22
+00:03:06,346 --> 00:03:12,285
+[MÓDULO 04] Denúncias ou informações isoladas não representam autorização automática para operações.
+
+23
+00:03:12,285 --> 00:03:20,519
+[MÓDULO 04] Da mesma forma, é proibido utilizar o blindado Mike sem autorização ou realizar operações em favelas sem liberação prévia.
+
+24
+00:03:20,519 --> 00:03:29,091
+[MÓDULO 04] O emprego de veículos especiais segue exclusivamente as determinações do comando e a organização prevista nas regras da cidade.
+
+25
+00:03:29,091 --> 00:03:34,490
+[MÓDULO 04] Grave esta diretriz: iniciativa individual não substitui autorização do comando.
+
+26
+00:03:35,990 --> 00:03:49,959
+[MÓDULO 05] Módulo de Locais de Processamento. É expressamente proibido permanecer acampado em locais de processamento aguardando a chegada de criminosos, mesmo quando houver denúncias ou informações sobre atividades ilícitas.
+
+27
+00:03:49,959 --> 00:04:04,581
+[MÓDULO 05] Existem apenas duas exceções: situações em que a ação possa ser iniciada fora do local de processamento, respeitando as regras da cidade, e casos de invasões realizadas conforme as condições previstas no regulamento interno.
+
+28
+00:04:04,581 --> 00:04:10,260
+[MÓDULO 05] Denúncias isoladas nunca autorizam acampamentos ou permanência irregular nesses pontos.
+
+29
+00:04:11,760 --> 00:04:28,051
+[MÓDULO 06] Módulo de Procedimento de Prisão. O policial somente deve concluir a prisão após conduzir o indivíduo até o interior da delegacia e realizar a colocação do preso na cela, respeitando os procedimentos do servidor.
+
+30
+00:04:28,051 --> 00:04:32,661
+[MÓDULO 06] A abordagem, por si só, não representa uma prisão concluída.
+
+31
+00:04:32,661 --> 00:04:48,260
+[MÓDULO 06] Siga sempre a sequência obrigatória: abordagem, condução à delegacia, chegada à unidade, entrada do detido na cela e registro formal da ocorrência, comunicando a equipe e a central sempre que necessário.
+
+32
+00:04:49,760 --> 00:04:56,945
+[MÓDULO 07] Módulo de Equipamentos e Limites de Armamento. Cada policial possui limites rígidos de equipamentos.
+
+33
+00:04:56,945 --> 00:05:09,806
+[MÓDULO 07] Em serviço e patrulhamento, são permitidos: uma arma de grosso calibre, uma pistola, uma algema, três coletes, trezentas munições de fuzil e cento e cinquenta munições de pistola.
+
+34
+00:05:09,806 --> 00:05:18,141
+[MÓDULO 07] Fora de serviço, em traje civil, são permitidos: uma pistola, cinquenta munições de pistola, uma algema e um colete.
+
+35
+00:05:18,141 --> 00:05:26,907
+[MÓDULO 07] Regra especial: somente é permitido portar armamento em traje civil quando o ponto de serviço estiver devidamente fechado.
+
+36
+00:05:26,907 --> 00:05:36,822
+[MÓDULO 07] É proibido portar excesso de armas, munições ou coletes, usar equipamentos militares fora de serviço ou retirar materiais sem autorização.
+
+37
+00:05:36,822 --> 00:05:46,450
+[MÓDULO 07] Posse irregular, desvio de materiais e corrupção são infrações gravíssimas, sujeitas a prisão administrativa no servidor e exoneração.
+
+38
+00:05:47,950 --> 00:05:59,709
+[MÓDULO 08] Módulo de Fardamento e Apresentação Pessoal. O uso correto do uniforme é obrigatório para todos os integrantes, independentemente do cargo ou patente.
+
+39
+00:05:59,709 --> 00:06:10,214
+[MÓDULO 08] Consulte obrigatoriamente os canais FARDAMENTO M, para o padrão masculino, e FARDAMENTO F, para o padrão feminino, no Discord oficial.
+
+40
+00:06:10,214 --> 00:06:25,580
+[MÓDULO 08] É proibido usar fardamento não autorizado, misturar peças de uniformes diferentes, alterar o padrão visual sem autorização, utilizar acessórios incompatíveis ou patrulhar fora do traje autorizado.
+
+41
+00:06:27,080 --> 00:06:35,380
+[MÓDULO 09] Módulo de Discord e Canais Obrigatórios. O Discord é a ferramenta central de comunicação e controle da corporação.
+
+42
+00:06:35,380 --> 00:06:47,975
+[MÓDULO 09] Leia integralmente o canal REGULAMENTO INTERNO. Registre todas as ocorrências no canal APREENSÕES E PRISÕES, pois ações não registradas podem deixar de contar para promoção.
+
+43
+00:06:47,975 --> 00:06:56,202
+[MÓDULO 09] Informe afastamentos em AUSÊNCIA com início, retorno previsto e motivo, e sinalize sua volta em REMOVER AUSÊNCIA.
+
+44
+00:06:56,202 --> 00:07:05,667
+[MÓDULO 09] Estude pelo canal MATERIAL DE ESTUDO e envie comprovantes de provas teóricas em SOLICITAR CORREÇÃO para validação de um instrutor.
+
+45
+00:07:05,667 --> 00:07:22,485
+[MÓDULO 09] Consulte REQUISITOS PROMOÇÃO, peça cursos práticos em SOLICITAR CURSO, acompanhe ANÚNCIO CURSO, consulte VALORES CURSOS, envie comprovantes em REGISTRO PARA PAGAMENTO e, ao cumprir tudo, preencha o formulário em SOLICITAR PROMOÇÃO.
+
+46
+00:07:22,485 --> 00:07:25,980
+[MÓDULO 09] Explore cada canal no painel interativo na tela.
+
+47
+00:07:27,480 --> 00:07:34,811
+[MÓDULO 10] Módulo de Cursos e Desenvolvimento Profissional. Sua evolução depende de estudo, treinamento e aprovação.
+
+48
+00:07:34,811 --> 00:07:46,751
+[MÓDULO 10] Nos cursos teóricos, estude o material disponibilizado, realize a avaliação, envie o comprovante em SOLICITAR CORREÇÃO e aguarde a validação e o registro por um instrutor.
+
+49
+00:07:46,751 --> 00:08:05,114
+[MÓDULO 10] Nos cursos práticos, faça o pedido em SOLICITAR CURSO, acompanhe os anúncios, agende com um instrutor, participe da atividade, realize a avaliação prática e efetue o pagamento conforme a tabela de VALORES CURSOS, enviando o comprovante em REGISTRO PARA PAGAMENTO.
+
+50
+00:08:05,114 --> 00:08:10,560
+[MÓDULO 10] Todos os cursos obrigatórios devem ser concluídos antes de solicitar promoção.
+
+51
+00:08:12,060 --> 00:08:22,734
+[MÓDULO 11] Módulo de Promoções e Progressão na Carreira. A promoção é consequência de mérito, comprometimento e cumprimento integral dos requisitos.
+
+52
+00:08:22,734 --> 00:08:29,279
+[MÓDULO 11] Não existe promoção automática apenas por tempo de serviço ou quantidade de prisões.
+
+53
+00:08:29,279 --> 00:08:44,862
+[MÓDULO 11] Cumpra a quantidade mínima de ações, registre corretamente suas ocorrências, conclua os cursos teóricos e práticos, mantenha boa conduta, respeite a hierarquia e esteja sem pendências administrativas.
+
+54
+00:08:44,862 --> 00:08:59,510
+[MÓDULO 11] Siga os cinco passos: consulte REQUISITOS PROMOÇÃO, confira cada item, preencha o formulário em SOLICITAR PROMOÇÃO, aguarde a análise de um oficial e espere a decisão e o registro oficial.
+
+55
+00:09:01,010 --> 00:09:10,020
+[MÓDULO 12] Módulo de Conduta e Responsabilidade. Todo policial deve agir com maturidade, profissionalismo e respeito aos cidadãos e colegas.
+
+56
+00:09:10,020 --> 00:09:25,525
+[MÓDULO 12] São estritamente proibidos o abuso de autoridade, a corrupção, o favorecimento, o uso ou compartilhamento de informações internas restritas, o desrespeito a instrutores e superiores e o abandono de serviço sem comunicação.
+
+57
+00:09:25,525 --> 00:09:33,907
+[MÓDULO 12] Também é proibido forjar ocorrências, prisões, apreensões ou comprovantes, bem como explorar bugs ou falhas do servidor.
+
+58
+00:09:33,907 --> 00:09:41,310
+[MÓDULO 12] Respeite sempre as regras gerais do FiveM Roleplay, evitando qualquer atitude antirroleplay ou metagaming.
+
+59
+00:09:42,810 --> 00:09:54,865
+[MÓDULO 13] Módulo de Medidas Disciplinares. O descumprimento das normas internas da organização e do servidor gera consequências proporcionais à gravidade e à reincidência.
+
+60
+00:09:54,865 --> 00:10:09,166
+[MÓDULO 13] As medidas disciplinares incluem orientação verbal, advertência formal, suspensão, rebaixamento de cargo, afastamento de funções, prisão no contexto do servidor quando aplicável e exoneração.
+
+61
+00:10:09,166 --> 00:10:21,371
+[MÓDULO 13] Infrações leves podem receber medidas educativas, enquanto reincidências, fraudes, corrupção, desvios de equipamentos e abuso de autoridade são tratados com rigor.
+
+62
+00:10:21,371 --> 00:10:30,880
+[MÓDULO 13] Toda apuração respeita o procedimento disciplinar interno, garantindo ao policial os canais apropriados para defesa ou revisão.
+
+63
+00:10:32,380 --> 00:10:40,751
+[MÓDULO 14] Módulo de Situações Práticas e Avaliação Final. Agora é o momento de colocar em prática tudo o que você aprendeu.
+
+64
+00:10:40,751 --> 00:10:49,345
+[MÓDULO 14] Analise com atenção cada cenário operacional nas oito simulações interativas a seguir e selecione a conduta correta.
+
+65
+00:10:49,345 --> 00:11:02,013
+[MÓDULO 14] Ao concluir as simulações, você avançará para a avaliação final obrigatória com quinze questões de múltipla escolha e pontuação mínima de oitenta por cento para aprovação.
+
+66
+00:11:02,013 --> 00:11:06,680
+[MÓDULO 14] Concentre-se e demonstre seu domínio das normas da instituição.
+
+67
+00:11:08,180 --> 00:11:11,968
+[MÓDULO 16] Você concluiu o treinamento inicial de integração.
+
+68
+00:11:11,968 --> 00:11:21,514
+[MÓDULO 16] A partir de agora, é sua responsabilidade aplicar o conhecimento adquirido e respeitar integralmente as normas da instituição.
+
+69
+00:11:21,514 --> 00:11:31,136
+[MÓDULO 16] Lembre-se: uma boa carreira não é construída apenas por patentes, mas por disciplina, comprometimento, conhecimento e respeito.
+
+70
+00:11:31,136 --> 00:11:42,879
+[MÓDULO 16] Não tenha pressa para crescer. Aprenda, pratique, respeite seus superiores e demonstre diariamente que está preparado para assumir novas responsabilidades.
+
+71
+00:11:42,879 --> 00:11:50,455
+[MÓDULO 16] A instituição precisa de integrantes comprometidos, não apenas de pessoas que desejam ocupar cargos.
+
+72
+00:11:50,455 --> 00:11:54,622
+[MÓDULO 16] Seja profissional. Seja disciplinado. Honre sua função.
+
+73
+00:11:54,622 --> 00:11:56,440
+[MÓDULO 16] Bem-vindo à instituição.

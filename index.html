@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Treinamento Institucional de Integração | FiveM Roleplay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app-shell" class="app-shell">
+    <!-- 16:9 Cinema Frame (1920x1080 aspect-locked on desktop, responsive on smaller screens) -->
+    <div id="cinema-frame" class="cinema-frame">
+      <!-- Cinematic Background Layer -->
+      <div class="bg-layer">
+        <img id="scene-bg" class="scene-bg" src="assets/images/scene_01_abertura.jpg" alt="Cena Institucional" />
+        <div class="bg-vignette"></div>
+        <div class="bg-grid-overlay"></div>
+      </div>
+
+      <!-- Top Institutional HUD -->
+      <header class="top-hud">
+        <div class="brand-area">
+          <div class="generic-emblem" aria-hidden="true">
+            <svg viewBox="0 0 40 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 2L36 8V20C36 30.5 29.2 38.8 20 42C10.8 38.8 4 30.5 4 20V8L20 2Z" stroke="#D4A843" stroke-width="2.2" fill="rgba(15,23,42,0.85)"/>
+              <path d="M20 9L29 12.5V20C29 26.5 25 31.8 20 34C15 31.8 11 26.5 11 20V12.5L20 9Z" stroke="rgba(212,168,67,0.5)" stroke-width="1.2" fill="rgba(212,168,67,0.08)"/>
+              <polygon points="20,14 21.8,18.2 26.3,18.6 22.8,21.5 23.9,26 20,23.5 16.1,26 17.2,21.5 13.7,18.6 18.2,18.2" fill="#D4A843"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-kicker">ORGANIZAÇÃO POLICIAL • FIVEM ROLEPLAY</span>
+            <h1 class="brand-title">TREINAMENTO INSTITUCIONAL DE INTEGRAÇÃO</h1>
+          </div>
+        </div>
+
+        <div class="hud-progress-wrap">
+          <div class="hud-progress-meta">
+            <span id="hud-module-label">Módulo 01 de 16</span>
+            <span id="hud-percent-label">6%</span>
+          </div>
+          <div class="hud-progress-track">
+            <div id="hud-progress-fill" class="hud-progress-fill" style="width: 6%;"></div>
+          </div>
+        </div>
+
+        <div class="hud-actions">
+          <button id="btn-modules" class="hud-btn" title="Abrir lista de módulos">
+            <span class="btn-icon">☰</span><span>Módulos</span>
+          </button>
+          <button id="btn-rules" class="hud-btn" title="Consultar regras e normas">
+            <span class="btn-icon">📖</span><span>Regras</span>
+          </button>
+          <button id="btn-alerts" class="hud-btn hud-btn-danger" title="Ver resumo de condutas proibidas">
+            <span class="btn-icon">⚠</span><span>Proibições</span>
+          </button>
+          <button id="btn-fullscreen" class="hud-btn hud-btn-icon-only" title="Alternar tela cheia">⛶</button>
+        </div>
+      </header>
+
+      <!-- Main Stage Content -->
+      <main id="stage-viewport" class="stage-viewport" aria-live="polite">
+        <!-- Dynamically rendered module content -->
+      </main>
+
+      <!-- Synchronized Subtitles Bar -->
+      <div id="subtitle-container" class="subtitle-container">
+        <div id="subtitle-text" class="subtitle-text">
+          Pressione Reproduzir para iniciar a narração institucional.
+        </div>
+      </div>
+
+      <!-- Bottom Cinematic Video Player Controls -->
+      <footer class="player-bar">
+        <div class="player-left">
+          <button id="btn-prev" class="ctrl-btn" title="Módulo anterior (Seta Esquerda)">⏮</button>
+          <button id="btn-play-pause" class="ctrl-btn ctrl-btn-primary" title="Reproduzir / Pausar narração (Espaço)">▶</button>
+          <button id="btn-replay" class="ctrl-btn" title="Reiniciar narração deste módulo">↺</button>
+          <button id="btn-next" class="ctrl-btn" title="Próximo módulo (Seta Direita)">⏭</button>
+        </div>
+
+        <div class="player-timeline">
+          <span id="time-current" class="time-label">00:00</span>
+          <input id="seek-bar" type="range" min="0" max="100" value="0" step="0.1" class="seek-bar" aria-label="Linha do tempo da narração" />
+          <span id="time-total" class="time-label">00:00</span>
+        </div>
+
+        <div class="player-right">
+          <button id="btn-cc" class="ctrl-pill active" title="Ativar/Desativar legendas">CC</button>
+          <div class="audio-group" title="Volume da Narração">
+            <button id="btn-mute-voice" class="ctrl-mini-btn" aria-label="Silenciar narração">🎙</button>
+            <input id="vol-voice" type="range" min="0" max="1" step="0.05" value="1" class="vol-slider" aria-label="Volume da narração" />
+          </div>
+          <div class="audio-group" title="Trilha Sonora Instrumental">
+            <button id="btn-mute-bgm" class="ctrl-mini-btn" aria-label="Ativar ou silenciar música">🎵</button>
+            <input id="vol-bgm" type="range" min="0" max="1" step="0.05" value="0.22" class="vol-slider" aria-label="Volume da trilha sonora" />
+          </div>
+        </div>
+      </footer>
+
+      <!-- Slide-over Module Navigation Drawer -->
+      <aside id="module-drawer" class="drawer hidden" aria-hidden="true">
+        <div class="drawer-header">
+          <div>
+            <span class="drawer-kicker">ESTRUTURA DO TREINAMENTO</span>
+            <h2>Módulos de Integração</h2>
+          </div>
+          <button id="btn-close-drawer" class="close-btn" aria-label="Fechar menu">✕</button>
+        </div>
+        <div id="module-list" class="drawer-body"></div>
+      </aside>
+
+      <!-- Rules Reference Modal -->
+      <div id="rules-modal" class="modal hidden" aria-hidden="true">
+        <div class="modal-card">
+          <div class="modal-header">
+            <div>
+              <span class="drawer-kicker">CONSULTA RÁPIDA INSTITUCIONAL</span>
+              <h2 id="modal-title">Normas e Procedimentos Obrigatórios</h2>
+            </div>
+            <button id="btn-close-modal" class="close-btn" aria-label="Fechar consulta">✕</button>
+          </div>
+          <div class="modal-search-bar">
+            <input id="rules-search" type="text" placeholder="Pesquisar regra, canal do Discord, equipamento ou procedimento..." />
+          </div>
+          <div id="modal-body" class="modal-body"></div>
+        </div>
+      </div>
+
+      <!-- Hidden HTML5 Audio Elements -->
+      <audio id="audio-voice" preload="auto"></audio>
+      <audio id="audio-bgm" src="assets/audio/bgm_institucional.mp3" loop preload="auto"></audio>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
